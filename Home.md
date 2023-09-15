@@ -2,9 +2,12 @@
 
 # Text to Image AIs
 
+## Week 02
 
 
-### Week 01
+
+
+## Week 01
 
 Base Image 01
 
