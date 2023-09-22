@@ -4,12 +4,21 @@
 
 ## Week 02
 
+Original Images of Fubao
+
+![fubao1](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/7aa54526-aeea-40d2-b623-65a6e50759ad)
+![fubao2](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/b19ab188-d751-470b-8a21-542209192d3e)
+![fubao3](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/675fedb3-c0a5-4b8c-b547-e0b936c4bcfc)
+![fubao4](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/a109615a-53f5-4813-9661-b68f7c4d670e)
+![fubao5](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/703d0fdb-2002-4587-9ffe-c069fe9832c1)
+![fubao6](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/eea4dd0a-eeea-463c-ad5e-a704431c3e43)
 
 
 <img width="1109" alt="Screenshot 2023-09-22 at 12 21 10 PM" src="https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/6970021b-b477-472f-9cee-a9e119e497c5">
 
 
 ![00007-4292733419](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/278909ef-e278-40bd-b665-1d593b939fa6)
+
 
 
 
