@@ -6,7 +6,10 @@
 
 
 
+<img width="1109" alt="Screenshot 2023-09-22 at 12 21 10 PM" src="https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/6970021b-b477-472f-9cee-a9e119e497c5">
 
+
+![00007-4292733419](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/278909ef-e278-40bd-b665-1d593b939fa6)
 
 
 
