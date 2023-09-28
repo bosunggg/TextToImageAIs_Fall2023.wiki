@@ -2,6 +2,25 @@
 
 # Text to Image AIs
 
+## Week 03
+
+![00011-3882893933](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/e80a0cf2-3837-41b2-8243-00ac52dc3419)
+
+![00009-3819673125](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/fcd11d2f-046a-45e1-b180-16eedefe3a8e)
+![00010-3940011510](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/976cdec8-98ef-48d8-bb0a-ecfa51760d69)
+
+![00007-3578648649](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/f2d4ba6f-e920-4351-ba67-1518040eb57d)
+![00008-1396428669](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/84304d06-2033-42b6-94ec-922d524332e6)
+
+![00000-3072835720](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/0a23db68-d341-4621-8899-0325f860fb8a)
+![00001-2906577777](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/a16b5e9a-f0ff-46ce-82b5-04dbec5fbfac)
+![00002-1169515629](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/04d714dc-cb88-42bb-ad1f-8691101b6740)
+![00003-2429268080](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/2c8a52a3-b006-4a64-aaa0-0724aa4e6f1a)
+![00004-2864367402](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/82dce44d-a76b-45b6-a60e-434ee56d7265)
+![00005-3683642476](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/a3b46f9c-c761-4f00-85f0-26260d1fc252)
+![00006-2504288305](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/5d293cd7-6e7a-4c38-a6a1-fbb7b2c0b65b)
+
+
 ## Week 02
 
 Original Images of Fubao
