@@ -5,10 +5,21 @@
 
 ## Week 04
 
-Here are three images that I wasn't satisfied with. The prompt I wrote was: People lying on the grass field that 
+### Here are three images that I wasn't satisfied with. 
+
+![271407846-fcd11d2f-046a-45e1-b180-16eedefe3a8e](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/e6cb15c4-593a-42c3-853c-2d78aa01fdf0)
+![271407841-f2d4ba6f-e920-4351-ba67-1518040eb57d](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/bda75480-b072-4111-bebd-66081a3a3b14)
+![271407844-84304d06-2033-42b6-94ec-922d524332e6](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/a7d8152f-3604-4fa8-88f6-ab810c4d0b17)
+
+
+The prompt I wrote was: "People lying on the grass field. Lots of greens. Luminism is an American landscape painting style of the 1850s to 1870s, characterized by effects of light in landscape, through the use of aerial perspective and the concealment of visible brushstrokes. Luminist landscapes emphasize tranquility, and often depict calm, reflective water and a soft, hazy sky. Luminist paintings.
+
+Then I figured that my original image, which is an isometric painting has, already different quality from the prompt, so I tried to adjust some of the different words for the prompt and the generation settings. 
 
 
 
+
+***
 
 ## Week 03
 
@@ -29,9 +40,12 @@ Here are three images that I wasn't satisfied with. The prompt I wrote was: Peop
 ![00006-2504288305](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/5d293cd7-6e7a-4c38-a6a1-fbb7b2c0b65b)
 
 
+
+***
+
 ## Week 02
 
-Original Images of Fubao
+### ## Original Images of Fubao
 
 ![fubao1](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/7aa54526-aeea-40d2-b623-65a6e50759ad)
 ![fubao2](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/b19ab188-d751-470b-8a21-542209192d3e)
@@ -49,23 +63,28 @@ Original Images of Fubao
 I'm pretty satisfied with the results, but some of the images are distorted and unrealistic pictures of Fu Bao. 
 
 
+
+
+
+***
+
 ## Week 01
 
-Base Image 01
+### Base Image 01
 
 ![00000-2898611284](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/beb2f83e-b1a3-4dd7-ae5e-0141cb20d12b)
 
-Settings detail 01
+### Settings detail 01
 
 !<img width="1349" alt="Screenshot 2023-09-11 at 4 12 41 PM" src="https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/1d97c7d1-f38d-45fd-b7d5-4e7bb4ea9eac">
 
 
-Base Image 02
+### Base Image 02
 
 ![00006-807551774](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/f29ca40d-6a8c-4e5f-a045-d9078467f40a)
 
 
-Settings detail 02
+### Settings detail 02
 
 <img width="1354" alt="Screenshot 2023-09-11 at 4 58 41 PM" src="https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/e7048a4e-46b5-4715-b02b-826f67f358e0">
 
