@@ -46,7 +46,7 @@ Original Images of Fubao
 
 ![00007-4292733419](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/278909ef-e278-40bd-b665-1d593b939fa6)
 
-
+I'm pretty satisfied with the results, but some of the images are distorted and unrealistic pictures of Fu Bao. 
 
 
 ## Week 01
