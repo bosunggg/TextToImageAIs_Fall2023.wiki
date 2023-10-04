@@ -5,7 +5,7 @@
 
 ## Week 04
 
-### Here are three images that I wasn't satisfied with. 
+**Here are three images that I wasn't satisfied with. **
 
 ![271407846-fcd11d2f-046a-45e1-b180-16eedefe3a8e](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/e6cb15c4-593a-42c3-853c-2d78aa01fdf0)
 ![271407841-f2d4ba6f-e920-4351-ba67-1518040eb57d](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/bda75480-b072-4111-bebd-66081a3a3b14)
