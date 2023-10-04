@@ -2,6 +2,13 @@
 
 # Text to Image AIs
 
+## Week 04
+
+Here are three images that I wasn't satisfied with. 
+
+
+
+
 ## Week 03
 
 ![00011-3882893933](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/e80a0cf2-3837-41b2-8243-00ac52dc3419)
