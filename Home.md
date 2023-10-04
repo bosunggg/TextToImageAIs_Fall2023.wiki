@@ -19,6 +19,33 @@ Then I figured that my original image, which is an isometric painting has, alrea
 So I got rid of the word "people" seemed like that AI wasn't able to capture a group of people from the image I gave, instead of people I asked for a scene: "best high quality landscape, in the morning light, Overlooking new york beautiful city with the empire state building. from a tall house, by Greg Rutkowski and thomas kinkade, Trending on artstationmakoto Shinkai style"
 
 
+**Here are the results**
+
+
+<img width="640" alt="Screenshot 2023-10-04 at 11 27 41 AM" src="https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/e1be319a-50eb-4623-ad56-e438efef03c6">
+
+![00001-4087603412](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/08157361-aa99-40b2-9d24-973bfdaf7022)
+
+![00002-3337472966](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/3b885a3f-ca78-4cc0-87aa-40269f29c2e2)
+
+![00003-1348191687](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/d383333f-f284-4bdd-8bd9-4e8bb6e722ae)
+
+![00003-1107735803](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/b054d57f-ae95-4134-a10d-41648e3279fb)
+
+
+
+<img width="627" alt="Screenshot 2023-10-04 at 11 28 17 AM" src="https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/0dc0c0d0-ae76-484a-bf91-fbbab1cae614">
+
+![00005-2451591184](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/e8fd71a7-3bb0-4f74-8dfd-5f42ac092365)
+
+![00006-40371231](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/54431cad-0f93-467a-be89-9fd5543fb58a)
+
+![00007-446944960](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/f05b95eb-1556-4e05-a668-d017c0f6a8da)
+
+![00008-1003941561](https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/45c99e0e-6a32-4375-be0f-7ab039d3e65b)
+
+
+
 
 
 ***
