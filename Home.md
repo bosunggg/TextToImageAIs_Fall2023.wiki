@@ -16,6 +16,8 @@ The prompt I wrote was: "People lying on the grass field. Lots of greens. Lumini
 
 Then I figured that my original image, which is an isometric painting has, already different quality from the prompt, so I tried to adjust some of the different words for the prompt and the generation settings. 
 
+So I got rid of the word "people" seemed like that AI wasn't able to capture a group of people from the image I gave, instead of people I asked for a scene: "best high quality landscape, in the morning light, Overlooking new york beautiful city with the empire state building. from a tall house, by Greg Rutkowski and thomas kinkade, Trending on artstationmakoto Shinkai style"
+
 
 
 
