@@ -2,9 +2,10 @@
 
 # Text to Image AIs
 
+
 ## Week 04
 
-Here are three images that I wasn't satisfied with. 
+Here are three images that I wasn't satisfied with. The prompt I wrote was: People lying on the grass field that 
 
 
 
