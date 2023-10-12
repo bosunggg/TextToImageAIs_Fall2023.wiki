@@ -6,21 +6,29 @@
 
 **Ideate & prototype for Final Assignment**
 
-Create a set of 6 - 12 or more images or a 2-5 minute animation around one subject or one theme. 
-You can re-work on the subject you picked on week 1, or create an entirely new set of images/animations.
+# # # # # # Create a set of 6 - 12 or more images or a 2-5 minute animation around one subject or one theme. 
+# # # # # # You can re-work on the subject you picked on week 1, or create an entirely new set of images/animations.
 
-You can use the image set or the animation to tell a visual story, or you can use them as assets for other projects. In either way, they should satisfy the following requirements:
-Using at least one technique from week 2 (text space) and 3 (image space)
+# # # # # # You can use the image set or the animation to tell a visual story, or you can use them as assets for other projects. In either way, they should satisfy the following requirements:
+# # # # # # Using at least one technique from week 2 (text space) and 3 (image space)
 
-Highlight the difference between your original generation if you’re regenerating on top of the old ones
+# # # # # # Highlight the difference between your original generation if you’re regenerating on top of the old ones
 
-Explain your process
+# # # # # # Explain your process
 
-If you’re generating the images as assets for other projects, e.g., as textures for a 3D scene, explain how these images will be used and why you generate them in such ways
+# # # # # # If you’re generating the images as assets for other projects, e.g., as textures for a 3D scene, explain how these images will be used and why you generate them in such ways
 
-Using a customized model is encouraged but optional
+# # # # # # Using a customized model is encouraged but optional
 
-Everyone will be given 5-7 minutes to present and receive feedback
+# # # # # # Everyone will be given 5-7 minutes to present and receive feedback
+
+
+
+I began using AI for image generation to explore the world of 3D isometric spaces. Following that, I made several attempts to create a short animation that would smoothly shift this space from an indoor scene to an outdoor setting, complete with people lying on a grassy field. However, as you can see from my progress, the outcome didn't quite align with my initial vision. 
+
+So here's my new 
+
+
 
 ## Week 04
 
