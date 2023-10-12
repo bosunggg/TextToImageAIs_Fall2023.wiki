@@ -20,7 +20,7 @@ Explain your process
 
 
 
-
+---------------------------------------------------------------------------------------------------------------
 
 
 I began using AI for image generation to explore the world of 3D isometric spaces. Following that, I made several attempts to create a short animation that would smoothly shift this space from an indoor scene to an outdoor setting, complete with people lying on a grassy field. However, as you can see from my progress, the outcome didn't quite align with my initial vision. 
