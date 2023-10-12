@@ -6,21 +6,6 @@
 
 **Ideate & prototype for Final Assignment**
 
-Create a set of 6 - 12 or more images or a 2-5 minute animation around one subject or one theme. 
-You can re-work on the subject you picked on week 1, or create an entirely new set of images/animations.
-
-You can use the image set or the animation to tell a visual story, or you can use them as assets for other projects. In either way, they should satisfy the following requirements:
-Using at least one technique from week 2 (text space) and 3 (image space)
-
-Highlight the difference between your original generation if you’re regenerating on top of the old ones
-
-Explain your process
-
- If you’re generating the images as assets for other projects, e.g., as textures for a 3D scene, explain how these images will be used and why you generate them in such ways
-
-
-
----------------------------------------------------------------------------------------------------------------
 
 
 I began using AI for image generation to explore the world of 3D isometric spaces. Following that, I made several attempts to create a short animation that would smoothly shift this space from an indoor scene to an outdoor setting, complete with people lying on a grassy field. However, as you can see from my progress, the outcome didn't quite align with my initial vision. 
@@ -39,7 +24,7 @@ For the final project, I'll be working on another scene transformation animation
 
 <img width="725" alt="Screenshot 2023-10-12 at 4 02 59 PM" src="https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/225e75f6-a5cb-4911-8281-c6256d3e02c4">
 
-
+---------------------------------------------------------------------------------------------------------------
 
 **First Prompt:**
 
