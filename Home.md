@@ -30,7 +30,15 @@ For the final project, I'll be working on another scene transformation animation
 
 the finest high-quality landscape scene, basked in the gentle morning light, portraying a picturesque forest and countryside view. Imagine this scenic masterpiece from the vantage point of a tall house, inspired by the artistic styles of Greg Rutkowski and Thomas Kinkade. Create an artwork that embodies the trending aesthetics on ArtStation with a touch of Makoto Shinkai's signature style. Elevate the elements of nature and light to craft an enchanting landscape that captivates the viewer's imagination.
 
-**Second Prompt:**
+---------------------------------------------------------------------------------------------------------------
+**Second Prompt:** 
+
+Create a high-quality landscape image distinguished by the soft morning light, presenting an idyllic forest and countryside panorama. Visualize this scene as if observed from a tall residence, drawing inspiration from the artistic influences of Greg Rutkowski and Thomas Kinkade. Craft an artwork that encompasses the current artistic trends on ArtStation, incorporating elements of Makoto Shinkai's distinctive style. Elevate the natural elements and luminance to create an enchanting landscape that deeply engages the viewer's imagination.
+
+---------------------------------------------------------------------------------------------------------------
+**Third Prompt:** 
+
+
 
 
 
