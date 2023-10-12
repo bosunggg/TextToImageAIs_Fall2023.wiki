@@ -2,6 +2,9 @@
 
 # Text to Image AIs
 
+## Week 05
+
+**Ideate & prototype for Final Assignment**
 
 ## Week 04
 
