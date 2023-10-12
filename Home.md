@@ -38,6 +38,8 @@ Create a high-quality landscape image distinguished by the soft morning light, p
 ---------------------------------------------------------------------------------------------------------------
 **Third Prompt:** 
 
+a high-quality landscape image that captures the serene morning ambiance, featuring a charming forest and countryside scenery. Picture this idyllic scene from the perspective of a tall house, drawing inspiration from the artistic styles of Greg Rutkowski and Thomas Kinkade. Craft an artwork that reflects the current trends on ArtStation, while infusing a hint of Makoto Shinkai's unique aesthetic. Enhance the natural elements and play with the interplay of light to create a captivating landscape that sparks the viewer's imagination.
+
 
 
 
