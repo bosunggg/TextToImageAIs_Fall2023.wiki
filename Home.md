@@ -25,6 +25,10 @@ Explain your process
 
 I began using AI for image generation to explore the world of 3D isometric spaces. Following that, I made several attempts to create a short animation that would smoothly shift this space from an indoor scene to an outdoor setting, complete with people lying on a grassy field. However, as you can see from my progress, the outcome didn't quite align with my initial vision. 
 
+I also realized that it requires a good understanding of visual aesthetics, animation techniques, and the use of generative AI models. Experimentation and attention to detail are key to achieving the desired results. 
+
+For the final project, I'll be working on another scene transformation animation or series of images. However, instead of transitioning from an indoor to an outdoor setting, this time, I'll focus on the transformation of a natural landscape into a vibrant cityscape.
+
 **So here are my new reference images:**
 
 <img width="519" alt="Screenshot 2023-10-12 at 4 01 47 PM" src="https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/613bccc8-b325-4507-9180-a24e06de4ab7">
@@ -38,6 +42,10 @@ I began using AI for image generation to explore the world of 3D isometric space
 
 
 **First Prompt:**
+
+the finest high-quality landscape scene, basked in the gentle morning light, portraying a picturesque forest and countryside view. Imagine this scenic masterpiece from the vantage point of a tall house, inspired by the artistic styles of Greg Rutkowski and Thomas Kinkade. Create an artwork that embodies the trending aesthetics on ArtStation with a touch of Makoto Shinkai's signature style. Elevate the elements of nature and light to craft an enchanting landscape that captivates the viewer's imagination.
+
+**Second Prompt:**
 
 
 
