@@ -25,7 +25,16 @@ Explain your process
 
 I began using AI for image generation to explore the world of 3D isometric spaces. Following that, I made several attempts to create a short animation that would smoothly shift this space from an indoor scene to an outdoor setting, complete with people lying on a grassy field. However, as you can see from my progress, the outcome didn't quite align with my initial vision. 
 
-So here's my new reference: 
+**So here are my new reference images: **
+
+<img width="519" alt="Screenshot 2023-10-12 at 4 01 47 PM" src="https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/613bccc8-b325-4507-9180-a24e06de4ab7">
+
+<img width="308" alt="Screenshot 2023-10-12 at 4 02 19 PM" src="https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/868984a6-8a36-400f-9f17-584f5cd5ecfd">
+
+<img width="612" alt="Screenshot 2023-10-12 at 4 02 27 PM" src="https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/817acc74-792d-4122-863f-36f1706c4871">
+
+<img width="725" alt="Screenshot 2023-10-12 at 4 02 59 PM" src="https://github.com/bosunggg/TextToImageAIs_Fall2023/assets/112652093/225e75f6-a5cb-4911-8281-c6256d3e02c4">
+
 
 
 
