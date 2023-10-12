@@ -6,6 +6,22 @@
 
 **Ideate & prototype for Final Assignment**
 
+Create a set of 6 - 12 or more images or a 2-5 minute animation around one subject or one theme. 
+You can re-work on the subject you picked on week 1, or create an entirely new set of images/animations.
+
+You can use the image set or the animation to tell a visual story, or you can use them as assets for other projects. In either way, they should satisfy the following requirements:
+Using at least one technique from week 2 (text space) and 3 (image space)
+
+Highlight the difference between your original generation if you’re regenerating on top of the old ones
+
+Explain your process
+
+If you’re generating the images as assets for other projects, e.g., as textures for a 3D scene, explain how these images will be used and why you generate them in such ways
+
+Using a customized model is encouraged but optional
+
+Everyone will be given 5-7 minutes to present and receive feedback
+
 ## Week 04
 
 **Here are three images that I wasn't satisfied with. **
