@@ -2,6 +2,10 @@
 
 # Text to Image AIs
 
+## Week 06
+
+**Linke to final:** https://www.figma.com/file/Rf448k1bqGRWoVqyHQdbLg/Text-to-Image-Ais---Final?type=design&node-id=0%3A1&mode=design&t=6Zt4LdvTBwvvID0B-1
+
 ## Week 05
 
 **Ideate & prototype for Final Assignment**
